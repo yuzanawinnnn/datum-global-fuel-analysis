@@ -1,5 +1,9 @@
 <?php
 require_once 'config.php';
+/*
+ * Author: Issa Batoul 2271098
+ */
+
 
 function h($value) {
     return htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8');

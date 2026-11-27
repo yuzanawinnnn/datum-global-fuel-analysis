@@ -1,6 +1,8 @@
 <?php
 require_once 'config.php';
-
+/*
+ * Author: Issa Batoul 2271098
+ */
 // Only accept POST requests
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     header('Location: manage_data.php');

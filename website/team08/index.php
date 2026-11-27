@@ -1,5 +1,8 @@
 <?php
 require_once 'config.php';
+/*
+ * Author: Issa Batoul 2271098
+ */
 
 $totalPrices = $pdo->query(
     "SELECT COUNT(*) FROM fuel_prices"

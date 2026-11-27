@@ -1,4 +1,8 @@
 <?php
+/*
+ * Author: Madina
+ */
+
 require_once __DIR__.'/config.php';
 function h($v) { return htmlspecialchars((string)$v, ENT_QUOTES, 'UTF-8'); }
 function input($key,$default='') { return isset($_GET[$key]) && is_string($_GET[$key]) ? $_GET[$key] : $default; }

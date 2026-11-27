@@ -1,6 +1,10 @@
 <?php
 require_once 'config.php';
 
+/*
+ * Author: Issa Batoul 2271098
+ */
+
 $_SESSION['last_page'] = 'Manage Data';
 
 // Generate security token

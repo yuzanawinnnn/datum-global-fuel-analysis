@@ -1,6 +1,9 @@
-
 <?php
 $currentPage = basename($_SERVER['PHP_SELF']);
+
+/*
+ * Author: Issa Batoul 2271098
+ */
 
 if ($currentPage === 'record_form.php') {
     $currentPage = 'manage_data.php';

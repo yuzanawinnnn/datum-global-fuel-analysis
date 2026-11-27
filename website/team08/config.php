@@ -3,6 +3,10 @@ if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
 
+/*
+ * Author: Issa Batoul 2271098
+ */
+
 // Database configuration
 $host = getenv('DB_HOST') ?: 'localhost';
 $dbname = 'team08';

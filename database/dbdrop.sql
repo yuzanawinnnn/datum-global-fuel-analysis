@@ -1,3 +1,4 @@
+-- Author: Yuzana Win
 USE team08;
 
 DROP TABLE IF EXISTS fuel_prices;
